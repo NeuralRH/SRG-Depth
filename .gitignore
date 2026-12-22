@@ -1,0 +1,26 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Training logs and temporary outputs
+runs/
+tmp/
+logs/
+outputs/
+*.tfevents*
+
+# Generated dataset caches and evaluation dumps
+splits/*/gt_depths.npz
+*.npy
+*.ply
+
+# Virtual environments and IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
