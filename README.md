@@ -5,7 +5,7 @@ Official PyTorch implementation of **SRG-Depth: Sparse-Index Routing and Entropy
 **Authors:** Ronghua Wu<sup>1</sup>, Yuanyao Lu<sup>1,*</sup>, Yanjie Zhong<sup>2</sup>, Chen Tao<sup>1</sup>  
 <sup>1</sup> College of Control Science and Engineering, North China University of Technology, Beijing, China  
 <sup>2</sup> School of Automation Science and Electrical Engineering, Beihang University, Beijing, China  
-<sup>*</sup> Corresponding author: `luyy@ncut.edu.cn`
+
 
 ---
 
